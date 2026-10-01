@@ -187,11 +187,11 @@
 
 ### Streaming Metadata. ❤🎶
 
-<div align=center>
- 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=315qor4zyvgacm64ungtvo4v7p4a&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&bar_color=53b14f&bar_color_cover=true)](https://open.spotify.com/user/315qor4zyvgacm64ungtvo4v7p4a)
- 
-![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=315qor4zyvgacm64ungtvo4v7p4a&unique={true|1|on|yes})
+<div align="center">
+
+[![Spotify Recently Played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=315qor4zyvgacm64ungtvo4v7p4a&theme=spotify&count=6&width=430&radius=6)](https://open.spotify.com/user/315qor4zyvgacm64ungtvo4v7p4a)
+
+</div>
 
 ---
 
