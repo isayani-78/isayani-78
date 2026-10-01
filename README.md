@@ -189,7 +189,7 @@
 
 <div align="center">
 
-[![Spotify Recently Played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=315qor4zyvgacm64ungtvo4v7p4a&theme=spotify&count=6&width=430&radius=6)](https://open.spotify.com/user/315qor4zyvgacm64ungtvo4v7p4a)
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=315qor4zyvgacm64ungtvo4v7p4a&theme=spotify&count=6&width=430&radius=6)
 
 </div>
 
