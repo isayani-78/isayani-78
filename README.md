@@ -1,7 +1,7 @@
 ![Header](./github-header-image.png)    
 
 ---   
-## Click here to visit my portfolio -> [(www.sayanimaity78.site)](https://sayanimaity.site)
+## Click here to visit my portfolio -> [(www.sayanimaity78.site)](https://sayanimaity78.site)
 
 </a>
 <a href="https://github.com/isayani-78?tab=followers"><img src="https://img.shields.io/github/followers/isayani-78?label=Followers&style=social" alt="GitHub Badge"></a>
