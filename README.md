@@ -1,7 +1,13 @@
 ![Header](./github-header-image.png)    
 
 ---   
-## Click here to visit my website -> [(www.sayanimaity78.site)](https://sayanimaity.site)
+## Click here to visit my portfolio -> [(www.sayanimaity78.site)](https://sayanimaity.site)
+
+</a>
+<a href="https://github.com/isayani-78?tab=followers"><img src="https://img.shields.io/github/followers/isayani-78?label=Followers&style=social" alt="GitHub Badge"></a>
+<a href ="https://metrics.lecoq.io/insights/isayani-78"><img src="https://img.shields.io/badge/-informational?&label=GitHub+Metrics&style=social"/></a>
+
+</p>
 
 💫 **ABOUT ME**
 
@@ -200,6 +206,21 @@
 <div align="center">
   <img src="locard-quote.jpg" alt="Every contact leaves a trace - Edmond Locard" width="800"/>
 </div>
+
+### Github Statistics :
+
+<div align="center">
+   <a href="https://github.com/isayani-78">
+ 
+   <img src="https://github-readme-stats.vercel.app/api?username=isayani-78&show_icons=true&rank_icon=github&theme=highcontrast&card_width=320" width=49% height=100%/>
+   </a>
+   <a href="https://github.com/isayani-78">
+   <img src="https://github-readme-streak-stats.herokuapp.com?user=isayani-78&theme=highcontrast&date_format=M%20j%5B%2C%20Y%5D" alt="isayani-78" width=49% height=100%/>
+   <br/>
+   </a>
+</div>
+ 
+
 
 
 
