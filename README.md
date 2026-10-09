@@ -206,7 +206,7 @@
   <img src="locard-quote.jpg" alt="Every contact leaves a trace - Edmond Locard" width="800"/>
 </div>
 
-### Github Statistics :
+### Statistics :
 
 <div align="center">
    <a href="https://github.com/isayani-78">
