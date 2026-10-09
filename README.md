@@ -16,7 +16,6 @@
 
 - 🛡️Specializing in **VAPT, Digital Forensics & AI-Driven Security**  
 - 👨‍💻 All my projects are available at [GitHub](https://github.com/isayani-78)  
-- 💻 Resume Portfolio: [sayanimaity78.site](https://sayanimaity78.site)
 - 🔗 All my links in one place: [tr.ee/isayani](https://tr.ee/isayani)
 - 💬 Ask me about **Digital Investigations & Ethical Hacking**  
   
