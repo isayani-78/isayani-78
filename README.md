@@ -4,7 +4,7 @@
 ## Click here to visit my portfolio -> [(www.sayanimaity78.site)](https://sayanimaity78.site)
 
 </a>
-<a href="https://github.com/isayani-78?tab=followers"><img src="https://img.shields.io/github/followers/isayani-78?label=Followers&style=social" alt="GitHub Badge"></a>
+<a href="https://github.com/isayani-78?tab=followers"><img src="https://img.shields.io/github/followers/isayani-78?label=Followers&style=social&v=2" alt="GitHub Badge"></a>
 <a href ="https://metrics.lecoq.io/insights/isayani-78"><img src="https://img.shields.io/badge/-informational?&label=GitHub+Metrics&style=social"/></a>
 </p>
 
