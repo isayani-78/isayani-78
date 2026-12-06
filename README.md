@@ -106,7 +106,7 @@
     </td>
 
    <td align="center" width="50%">
-      <strong> Top 5% on TryHackMe</strong><br><br>
+      <strong> Top 4% on TryHackMe</strong><br><br>
       Demonstrating hands-on expertise through practical cybersecurity challenges,
       offensive security labs, and continuous skill development.
     </td>
