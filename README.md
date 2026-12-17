@@ -194,7 +194,7 @@
 
 <div align="center">
 
-![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=315qor4zyvgacm64ungtvo4v7p4a&theme=spotify&count=6&width=430&radius=6)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=315qor4zyvgacm64ungtvo4v7p4a&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=315qor4zyvgacm64ungtvo4v7p4a&redirect=true)
 
 </div>
 
